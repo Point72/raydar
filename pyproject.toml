@@ -34,6 +34,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
 ]
 
 dependencies = [
@@ -64,6 +65,7 @@ develop = [
     "hatchling",
     "httpx2",
     "mdformat",
+    "mdformat-myst",
     "mdformat-tables>=1",
     "pytest",
     "pytest-asyncio",
@@ -101,7 +103,7 @@ replace = 'version = "{new_version}"'
 [tool.coverage.run]
 branch = true
 omit = [
-    "raydar/tests/integration/",
+    "raydar/tests/integration/*",
 ]
 
 [tool.coverage.report]
